@@ -1,0 +1,4 @@
+Ciphertext: 39 25 84 1d 02 dc 09 fb dc 11 85 97 19 6a 0b 32 
+Encrypted 717 bytes (45 blocks) in 0.000256433 s
+Encrypted 524288000 bytes (32768000 blocks) in 1.21295 s
+Encrypted 524288000 bytes (32768000 blocks) in 9.37496 s

@@ -1,0 +1,2 @@
+Threads=16
+Encrypted 5242880000 bytes (327680000 blocks) in 5.89441 s

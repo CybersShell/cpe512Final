@@ -1,0 +1,18 @@
+ 
+============================================================
+=====     Queued job information at submit time        =====
+============================================================
+  The submitted file is: encryptSerial.sh
+  The time limit is 01:00:00 HH:MM:SS.
+  The target directory is: /home/uahclsf0088/Project
+  The memory limit is: 24gb
+  The job will start running after: 202612061441.08
+  Job Name: encryptSerialshSCR
+  Queue: -q class -W group_list=classq
+  Constraints: 
+  Command typed:
+/scripts/run_script encryptSerial.sh     
+  Queue submit command:
+qsub -q class -W group_list=classq -j oe -N encryptSerialshSCR -a 202612061441.08 -r n -M anw0044@uah.edu -l walltime=01:00:00 -l select=ncpus=1:mem=24000mb 
+  Job number: 133050
+ 

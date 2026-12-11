@@ -1,0 +1,2 @@
+Serial version
+Encrypted 10485760000 bytes (655360000 blocks) in 188.24 s
